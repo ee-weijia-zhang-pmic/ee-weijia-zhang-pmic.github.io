@@ -107,6 +107,11 @@ html += `
       <img src="assets/gp.png" alt="Photo with Prof. Ng">
       <p>Our team</p>
     </div>
+
+   <div class="group-photo-item">
+      <img src="assets/nailong.jpg" alt="Celebrating Fengtong's undergraduate graduation">
+      <p>Our team</p>
+    </div>
     
   </div>
 </section>
